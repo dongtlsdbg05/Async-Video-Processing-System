@@ -1,0 +1,6 @@
+@AVPS.Api_HostAddress = http://localhost:5263
+
+GET {{AVPS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

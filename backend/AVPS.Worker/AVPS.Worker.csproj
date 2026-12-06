@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-AVPS.Worker-7f3a7b82-ffb7-4024-b734-cedb9351e4c0</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.14" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AVPS.Core\AVPS.Core.csproj" />
+    <ProjectReference Include="..\AVPS.Infrastructure\AVPS.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AVPS.Api/AVPS.Api.csproj" />
+  <Project Path="AVPS.Core/AVPS.Core.csproj" />
+  <Project Path="AVPS.Infrastructure/AVPS.Infrastructure.csproj" />
+  <Project Path="AVPS.Worker/AVPS.Worker.csproj" />
+</Solution>
